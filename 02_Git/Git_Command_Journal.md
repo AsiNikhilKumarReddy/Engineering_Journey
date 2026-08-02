@@ -24,9 +24,13 @@ git add README.md ( Git moved the file from the working directory to the staging
 
 git restore --staged <file>  ( if you want to unstage the file again then use this command )  after this command red colour ( unstaged )
 
+PS C:\Users\User\OneDrive\Documents\Engineering_Journey> git log --oneline
+error: cannot spawn less: Function not implemented
+fatal: unable to execute pager 'less'
 
+git --no-pager log --oneline
 
-
-
-
+git branch ( To show current branch you are loacted in with * )
+git branch feature_git_learning ( To create new branch )
+git switch feature_git_learning ( To switch to different branch )
 
