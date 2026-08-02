@@ -80,4 +80,14 @@ Every major milestone, project, and learning note will be documented here.
 
 ---
 
+---
+
+Learning Git step by step by step
+
+## 📖 Current Progress
+
+- Git Environment Setup ✅
+- First Commit ✅
+- First Push to GitHub ✅
+
 ⭐ Thank you for visiting my repository.
